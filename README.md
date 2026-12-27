@@ -9,7 +9,7 @@ Conventional AI study tools and quiz generators fail learners in three overlooke
 3. **Unchecked explanations:** Chatbots often invent or drift from the student's actual course notes instead of grounding grading directly in the source material.
 
 ## The Solution
-**WeakSpot** is a stateful, tool-using **AI Study Agent** powered by **Gemini Interactions API (`gemini-3.8-flash`)** and **Streamlit**. Instead of running a rigid script or generating a static quiz, the agent inspects the student's request and current mastery state on every turn, dynamically chooses which tools to invoke, and switches strategies when a learner struggles.
+**WeakSpot** is a stateful, tool-using **AI Study Agent** powered by **Gemini Interactions API (`gemini-3.5-flash-lite`)** and **Streamlit**. Instead of running a rigid script or generating a static quiz, the agent inspects the student's request and current mastery state on every turn, dynamically chooses which tools to invoke, and switches strategies when a learner struggles.
 
 ```
 Student Input (notes / answer / request)
