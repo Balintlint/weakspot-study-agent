@@ -666,7 +666,6 @@ def main() -> None:
         layout="wide",
         initial_sidebar_state="expanded",
     )
-
     init_state(st.session_state)
 
     st.markdown(
@@ -679,10 +678,14 @@ def main() -> None:
             border-radius: 12px;
             padding: 12px 16px;
         }
+        div[data-testid="stMetric"] * {
+            color: #0F172A !important;
+        }
         </style>
         """,
         unsafe_allow_html=True,
     )
+
 
     # --- Sidebar ---
     with st.sidebar:
