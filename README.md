@@ -60,5 +60,5 @@ streamlit run app.py
 4. Click **Deploy**.
 
 ## Live Submission Links
-- **Live App:** `<ADD_YOUR_STREAMLIT_URL>`
-- **Demo Video (<3 min):** `<ADD_YOUR_VIDEO_URL>`
+- **Live App:** `https://weakspot-study-agent.streamlit.app/`
+- **Demo Video (<3 min):** `https://youtu.be/Tn4_OxPR9Nc`
