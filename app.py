@@ -7,7 +7,7 @@ from typing import Any
 import streamlit as st
 from google import genai
 
-DEFAULT_MODEL_ID = "gemini-3.8-flash"
+DEFAULT_MODEL_ID = "gemini-3.5-flash-lite"
 MAX_NOTES_CHARS = 20_000
 MAX_UPLOAD_BYTES = 200_000
 MAX_TOOL_ROUNDS = 6
