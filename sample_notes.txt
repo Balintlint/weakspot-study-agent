@@ -1,0 +1,36 @@
+Microeconomics — Core Exam Notes
+
+1. Price Elasticity of Demand (PED)
+Price elasticity of demand measures how strongly quantity demanded responds to a change in price.
+Formula: PED = (% change in quantity demanded) / (% change in price).
+We interpret the absolute value |PED|:
+- If |PED| > 1, demand is elastic (buyers are sensitive to price; e.g., movie tickets or restaurant meals).
+- If |PED| < 1, demand is inelastic (buyers are less sensitive to price; e.g., insulin or basic utilities).
+- If |PED| = 1, demand is unit elastic.
+Total revenue rule: When demand is inelastic, raising price increases total revenue. When demand is elastic, raising price decreases total revenue.
+
+2. Marginal Cost (MC)
+Marginal cost is the extra total cost incurred by producing one additional unit of output.
+Formula: MC = ΔTC / ΔQ (the change in total cost divided by the change in quantity).
+Because fixed costs do not change with output in the short run, marginal cost depends strictly on changes in variable cost.
+Profit-maximizing firms in competitive markets produce up to the point where Marginal Revenue equals Marginal Cost (MR = MC).
+
+3. Opportunity Cost
+Opportunity cost is the value of the next best alternative forgone when making a choice.
+It includes both explicit costs (direct money spent) and implicit costs (forgone income or time).
+Example: Attending university costs tuition (explicit) plus the salary you could have earned working full time (implicit).
+Sunk costs—past costs that cannot be recovered—are NOT part of opportunity cost and should be ignored in marginal decisions.
+
+4. Law of Diminishing Marginal Returns
+In the short run, when at least one input is fixed (such as factory size or machinery), adding successive units of a variable input (such as labor) will eventually lead to smaller and smaller increases in additional output (marginal product).
+This happens because workers crowd the fixed equipment, not because newly hired workers are worse than earlier ones.
+
+5. Consumer Surplus
+Consumer surplus is the difference between the maximum price a consumer is willing to pay for a good and the actual market price they pay.
+Graphically, it is the area below the demand curve and above the market price line, up to the quantity purchased.
+A lower market price increases consumer surplus for existing buyers and brings new buyers into the market.
+
+6. Fixed vs. Variable Costs
+Fixed costs (FC) do not vary with the level of output in the short run (e.g., rent, insurance, salaried management). They must be paid even if output is zero.
+Variable costs (VC) change directly with the level of output (e.g., raw materials, hourly production wages, packaging).
+Total Cost is the sum: TC = FC + VC.
